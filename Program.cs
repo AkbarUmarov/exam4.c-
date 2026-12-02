@@ -51,6 +51,7 @@ var n = library.SearchByAuthor("Ayni");
 System.Console.WriteLine(n);
 var n2 = library.SearchByTitle("Maktabi kuhna");
 System.Console.WriteLine(n2);
+library.DisplayBooks();
 
 
 
